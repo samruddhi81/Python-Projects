@@ -1,4 +1,4 @@
-# 🧮 Engineering Calculator – Python
+# 🧮 Mini Project 02 Engineering Calculator
 
 A menu-driven Engineering Calculator developed using Python. This project performs seven mathematical operations and maintains a calculation history during program execution.
 

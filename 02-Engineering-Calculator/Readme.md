@@ -196,8 +196,3 @@ This project helped me understand how individual Python concepts can be combined
 Instead of writing separate logic for every menu selection, I used dictionaries and function references to make the calculator more organized and easier to extend.
 
 ---
-
-**Project:** Mini Project 02 – Engineering Calculator  
-**Version:** 1.0  
-**Status:** Completed  
-**Language:** Python 3

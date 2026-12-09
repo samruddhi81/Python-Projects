@@ -53,20 +53,6 @@ My upcoming learning goals include:
 - Work with databases and Python libraries.
 - Develop larger applications by combining multiple concepts.
 
-## 🧠 Learning Approach
-
-I follow a practical, project-based learning process:
-
-**Concept → Task → Review → Experiment → Project**
-
-1. **Concept:** Understand how a programming concept works.
-2. **Task:** Solve a small problem using that concept.
-3. **Review:** Identify mistakes and improve the implementation.
-4. **Experiment:** Test different inputs and observe program behaviour.
-5. **Project:** Apply the learned concepts in a practical application.
-
-Each project is an opportunity to apply knowledge, solve problems, debug code, and improve programming skills.
-
 ## 📈 Repository Progress
 
 This repository will grow as I progress from Python fundamentals to problem-solving, application development, and more advanced programming concepts.

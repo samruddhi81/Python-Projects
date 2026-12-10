@@ -1,4 +1,4 @@
-# 🐍 Python Projects
+# 🐍 # Python Projects
 
 A collection of Python projects focused on programming fundamentals, logical problem-solving, and practical application development.
 
@@ -10,15 +10,17 @@ To strengthen Python programming skills by applying theoretical concepts to prac
 
 ## 📂 Projects
 
-| No. | Project | Description | Status |
-|:---:|---|---|:---:|
+| **No.** | **Project** | **Description** | **Status** |
+| ------- | ----------- | --------------- | ---------- |
 | 01 | [Sensor Reading Analyzer](https://github.com/samruddhi81/Python-Projects/tree/main/01-Sensor-Reading-Analyzer) | Collects, validates, and analyzes sensor readings using Python functions, lists, loops, and exception handling. | Completed |
 | 02 | [Engineering Calculator](https://github.com/samruddhi81/Python-Projects/tree/main/02-Engineering-Calculator) | A menu-driven calculator supporting seven mathematical operations, dynamic function execution, input validation, and calculation history. | Completed |
+| 03 | [Sensor Data Logger](https://github.com/samruddhi81/Python-Projects/tree/main/03-Sensor-Data-Logger) | Collects timestamped temperature, humidity, and pressure readings, stores data in CSV files, displays historical records, and performs statistical analysis. | Completed |
 
 ## 🛠️ Technologies & Tools
 
 - **Programming Language:** Python 3
 - **Code Editor:** Visual Studio Code
+- **File Storage:** CSV
 - **Version Control:** Git
 - **Code Hosting:** GitHub
 
@@ -37,6 +39,14 @@ The projects in this repository cover the following Python concepts:
 - Argument Passing and Unpacking
 - Exception Handling (`try-except`)
 - Input Validation
+- File Handling (`open()`, `read`, `write`, and `append`)
+- Context Managers (`with open()`)
+- String Manipulation (`split()` and `join()`)
+- CSV File Processing
+- Data Conversion (`float()` and `str()`)
+- Date and Time Handling (`datetime`)
+- Persistent Data Storage
+- Statistical Analysis (`sum()`, `min()`, `max()`, and `len()`)
 - Basic Problem-Solving and Program Design
 
 *This list will expand as I learn and apply more Python concepts.*
@@ -49,13 +59,18 @@ My upcoming learning goals include:
 - Improve logical thinking and problem-solving skills.
 - Learn Object-Oriented Programming (OOP).
 - Practise Data Structures and Algorithms (DSA).
-- Explore file handling and persistent data storage.
-- Work with databases and Python libraries.
+- Explore Python's built-in modules and libraries.
+- Learn database integration using SQLite.
 - Develop larger applications by combining multiple concepts.
+- Explore Python applications in IoT and embedded systems.
 
 ## 📈 Repository Progress
 
-This repository will grow as I progress from Python fundamentals to problem-solving, application development, and more advanced programming concepts.
+Completed three practical Python projects, progressing from basic sensor data analysis to dynamic mathematical operations and persistent sensor data management.
+
+Each project introduces new concepts and builds upon the knowledge gained from previous projects.
+
+This repository will continue to grow as I progress from Python fundamentals to problem-solving, application development, and more advanced programming concepts.
 
 ---
 

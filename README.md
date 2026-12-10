@@ -1,4 +1,4 @@
-# 🐍 # Python Projects
+# 🐍 Python Projects
 
 A collection of Python projects focused on programming fundamentals, logical problem-solving, and practical application development.
 

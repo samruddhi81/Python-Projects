@@ -15,7 +15,7 @@ To strengthen Python programming skills by applying theoretical concepts to prac
 | 01 | [Sensor Reading Analyzer](https://github.com/samruddhi81/Python-Projects/tree/main/01-Sensor-Reading-Analyzer) | Collects, validates, and analyzes sensor readings using Python functions, lists, loops, and exception handling. | Completed |
 | 02 | [Engineering Calculator](https://github.com/samruddhi81/Python-Projects/tree/main/02-Engineering-Calculator) | A menu-driven calculator supporting seven mathematical operations, dynamic function execution, input validation, and calculation history. | Completed |
 | 03 | [Sensor Data Logger](https://github.com/samruddhi81/Python-Projects/tree/main/03-Sensor%20Data%20Logger) | Collects timestamped temperature, humidity, and pressure readings, stores data in CSV files, displays historical records, and performs statistical analysis. | Completed |
-| 04 | Student Performance Management System | A menu-driven application to add, display, and search student records, calculate academic statistics, prevent duplicate roll numbers, and maintain persistent records using CSV files. | Completed |
+| 04 | [Student Performance Management System](https://github.com/samruddhi81/Python-Projects/tree/main/04-Student%20Performance%20Management%20System) | A menu-driven application to add, display, and search student records, calculate academic statistics, prevent duplicate roll numbers, and maintain persistent records using CSV files. | Completed |
 
 ## 🛠️ Technologies & Tools
 

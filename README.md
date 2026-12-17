@@ -90,9 +90,3 @@ This repository will continue to grow as I progress from Python fundamentals to 
 ## About
 
 A collection of Python projects focused on problem-solving, programming fundamentals, and practical applications.
-
-### Resources
-
-[Readme](https://github.com/samruddhi81/Python-Projects#readme-ov-file)
-
-[Activity](https://github.com/samruddhi81/Python-Projects/activity)

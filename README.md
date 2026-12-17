@@ -16,7 +16,7 @@ To strengthen Python programming skills by applying theoretical concepts to prac
 | 02 | [Engineering Calculator](https://github.com/samruddhi81/Python-Projects/tree/main/02-Engineering-Calculator) | A menu-driven calculator supporting seven mathematical operations, dynamic function execution, input validation, and calculation history. | Completed |
 | 03 | [Sensor Data Logger](https://github.com/samruddhi81/Python-Projects/tree/main/03-Sensor%20Data%20Logger) | Collects timestamped temperature, humidity, and pressure readings, stores data in CSV files, displays historical records, and performs statistical analysis. | Completed |
 | 04 | [Student Performance Management System](https://github.com/samruddhi81/Python-Projects/tree/main/04-Student%20Performance%20Management%20System) | A menu-driven application to add, display, and search student records, calculate academic statistics, prevent duplicate roll numbers, and maintain persistent records using CSV files. | Completed |
-| 05 | Modular Student Management System | A refactored student management application organized into reusable functions, with separate responsibilities for adding, displaying, searching, and analyzing student records. | Completed |
+| 05 | [Modular Student Management System](https://github.com/samruddhi81/Python-Projects/tree/main/05-Modular%20Student%20Management%20System) | A refactored student management application organized into reusable functions, with separate responsibilities for adding, displaying, searching, and analyzing student records. | Completed |
 
 ## 🛠️ Technologies & Tools
 
